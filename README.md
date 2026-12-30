@@ -2,6 +2,10 @@
 
 A story game about Moss, a child who sets out to free Mab, the only family Moss has. This is an early version that covers the first part of the story.
 
+## [▶ Play in your browser](https://nhelgegren-development.github.io/fragments-of-the-soul-download/)
+
+Works on a computer or a phone, with nothing to install. Turn the phone sideways, and use Wi-Fi: the game downloads about 50 MB before it starts. Your saves stay in the browser you play in.
+
 ## [⬇ Download the game for Windows](https://github.com/nhelgegren-development/fragments-of-the-soul-download/releases/latest/download/Fragments-of-the-Soul-Windows.zip)
 
 1. Download the file above and unzip the whole folder.
