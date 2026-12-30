@@ -1,4 +1,4 @@
-# Fragments of the Soul
+# Fragments of the Soul (voices by elevenlabs.io)
 
 A story game about Moss, a child who sets out to free Mab, the only family Moss has. This is an early version that covers the first part of the story.
 
@@ -15,4 +15,4 @@ Found a bug, or something in the story that doesn't add up? [Write it here](http
 
 ## Credits
 
-Made with [Ren'Py](https://www.renpy.org/). The pictures were made with Google Gemini. Sound and font credits are in the game under **About** and in its `game/fonts` folder.
+Made with [Ren'Py](https://www.renpy.org/). The pictures were made with Google Gemini. The voices are by [elevenlabs.io](https://elevenlabs.io/). Sound and font credits are in the game under **About** and in its `game/fonts` folder.
